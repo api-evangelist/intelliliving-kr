@@ -1,0 +1,30 @@
+aid: intelliliving-kr
+name: A2A Paid Gateway (IntelliCore)
+description: 'A2A Paid Gateway (IntelliCore) is a company surfaced via the API Evangelist harvest backlog
+  (source: new-submission) and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/intelliliving-kr/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-07'
+modified: '2026-12-07'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://a2a.intelliliving.kr
+- type: Documentation
+  url: https://a2a.intelliliving.kr/llms.txt
+x-submission-notes: 'Metered agent-to-agent gateway in front of Intelli living''s own IntelliCore engines:
+  plain HTTP, A2A JSON-RPC and MCP on one key, prepaid credits (402 when out), trial via POST /api/onboard/trial.
+  OpenAPI 3.0.3 https://a2a.intelliliving.kr/openapi.json; MCP https://a2a.intelliliving.kr/mcp; MCP card
+  /mcp.json + /.well-known/mcp.json.'
+x-submission-probe: 12-07 root 200, invented 404; openapi 200; llms 200
